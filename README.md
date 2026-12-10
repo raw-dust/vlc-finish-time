@@ -3,8 +3,8 @@
 A VLC extension that shows what time the current video will finish playing, and how much time is left, at the speed you are watching it.
 
 ```
- Time left    1:02:20
- Finishes at  09:47:27 PM
+ Time left    1:01:15
+ Finishes at  05:55:38 PM
 ```
 
 ![Finish Time running in VLC](screenshot.jpg)
