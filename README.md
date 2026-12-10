@@ -7,6 +7,8 @@ A VLC extension that shows what time the current video will finish playing, and 
  Finishes at  09:47:27 PM
 ```
 
+![Finish Time running in VLC](screenshot.jpg)
+
 The time follows your system locale (12 or 24 hour). The message appears on the video for about 10 seconds.
 
 ## Install
